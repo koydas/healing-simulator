@@ -33,3 +33,5 @@ Read `docs/README.md` first; `docs/architecture.md` explains the layering and
 @.claude/skills/test-protocol/SKILL.md
 @.claude/skills/new-adr/SKILL.md
 @.claude/skills/pr-review-workflow/SKILL.md
+
+@AGENTS.md
